@@ -1,0 +1,96 @@
+🟦 CatBot — Privacy Policy
+Last Updated: 13 May 2026
+
+1. Introduction
+CatBot (“the Bot”) is a Discord application designed to provide moderation, utility, and automation features.
+This Privacy Policy explains what data the Bot collects, how it is used, and how it is stored.
+
+CatBot does not sell, share, or misuse any user data.
+
+2. Data We Collect
+CatBot only collects the minimum data required for its features to function:
+
+Automatically Collected Data
+Discord User IDs
+
+Discord Server IDs
+
+Message content only when required for moderation features
+
+Interaction data (slash commands, button clicks, etc.)
+
+Error logs (non‑sensitive)
+
+Optional Feature Data
+Some features may store:
+
+XP / leveling data
+
+Moderation case logs
+
+Server configuration settings
+
+CatBot does not collect:
+
+Email addresses
+
+IP addresses
+
+Payment information
+
+Personal identifying information outside of Discord
+
+3. How We Use Data
+Data is used only for:
+
+Running moderation commands
+
+Logging moderation actions
+
+Providing server configuration
+
+Improving bot stability and performance
+
+Preventing abuse or misuse of the Bot
+
+We do not use data for advertising or analytics.
+
+4. Data Storage
+All data is stored securely on the Bot’s server.
+
+No data is shared with third parties.
+
+Data is kept only as long as necessary for the Bot’s features.
+
+5. Data Removal
+Server owners may request:
+
+Deletion of server configuration
+
+Deletion of moderation logs
+
+Removal of stored XP/level data
+
+Users may request:
+
+Removal of their stored data (if applicable)
+
+Requests can be made via:
+Discord DM to the developer: ScorchedDamien
+
+6. Third‑Party Services
+CatBot interacts only with:
+
+Discord’s API
+
+Internal hosting services
+
+No external tracking or analytics services are used.
+
+7. Changes to This Policy
+This Privacy Policy may be updated at any time.
+Continued use of the Bot means you accept the updated policy.
+
+8. Contact
+For questions or data requests, contact:
+Discord: ScorchedDamien
